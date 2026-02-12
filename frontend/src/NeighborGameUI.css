@@ -1,0 +1,161 @@
+body {
+  margin: auto;
+  background: #0a0a0a;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+.game-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.game-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.npc-panel {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.npc-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 10px;
+}
+
+.suspicion-bar {
+  height: 10px;
+  background: #222;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.suspicion-fill {
+  height: 100%;
+  background: #e63946;
+  transition: width 0.4s ease;
+}
+
+.suspicion-text {
+  font-size: 12px;
+  margin-top: 6px;
+  color: #888;
+}
+
+.chat-box {
+  background: #0f0f0f;
+  border: 1px solid #222;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 15px;
+}
+
+.message {
+  padding: 10px 14px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  max-width: 70%;
+}
+
+.user-message {
+  background: #2563eb;
+  margin-left: auto;
+}
+
+.npc-message {
+  background: #1c1c1c;
+  border: 1px solid #2a2a2a;
+}
+
+.input-area {
+  display: flex;
+  border-top: 1px solid #222;
+  padding: 10px;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #111;
+  color: white;
+}
+
+.input-area button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.input-area button:hover {
+  background: #1d4ed8;
+}
+
+.game-over {
+  text-align: center;
+  font-size: 22px;
+  color: #ff4d4d;
+  margin-top: 15px;
+}
+
+/* AI typing / loading bubble */
+
+.loading-bubble {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.loading-bubble span {
+  width: 6px;
+  height: 6px;
+  background: #bbb;
+  border-radius: 50%;
+  animation: blink 1.4s infinite;
+}
+
+.loading-bubble span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loading-bubble span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0.2;
+    transform: translateY(0px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+  100% {
+    opacity: 0.2;
+    transform: translateY(0px);
+  }
+}
